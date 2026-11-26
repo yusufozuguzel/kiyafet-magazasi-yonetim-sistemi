@@ -12,9 +12,9 @@ Bu proje, üniversite veritabanı dersi kapsamında geliştirilen bir kıyafet m
 
 ## Kurulum Adımları
 
-1. `Database/` klasöründeki `.sql` dosyalarını numara sırasıyla (`01` -> `06`) SQL Server Management Studio (SSMS) üzerinden çalıştırın.
+1. `Database/` klasöründeki `.sql` dosyalarını numara sırasıyla SQL Server Management Studio (SSMS) üzerinden çalıştırın: önce `01_CreateDatabase.sql`, ardından `02_CreateTables.sql` (ve eklendikçe `03` -> `06` sırasıyla).
 2. `Application/` klasörü altındaki `.sln` dosyasını Visual Studio ile açın.
-3. `Application/KiyafetMagazasi/appsettings.example.json` dosyasını aynı klasöre `appsettings.local.json` adıyla kopyalayın ve bağlantı dizesini kendi SQL Server sunucu adınıza göre düzenleyin.
+3. `Application/KiyafetMagazasi/appsettings.example.json` dosyasını aynı klasöre `appsettings.local.json` olarak kopyalayın ve bağlantı metnindeki `Server=` kısmını kendi SQL Server sunucu adınıza göre düzenleyin.
 
 ## Ekip Kuralları
 

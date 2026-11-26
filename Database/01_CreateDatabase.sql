@@ -1,1 +1,3 @@
--- 01_CreateDatabase.sql : Veritabanı oluşturma betiği
+-- 01_CreateDatabase.sql : Veritabanını oluşturur
+CREATE DATABASE KiyafetMagazasi;
+GO
