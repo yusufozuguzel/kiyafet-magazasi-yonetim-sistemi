@@ -1,0 +1,1 @@
+-- 05_InsertTestData.sql : Test verilerini ekleme betiği

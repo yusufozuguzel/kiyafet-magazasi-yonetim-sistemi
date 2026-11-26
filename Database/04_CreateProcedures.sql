@@ -1,0 +1,1 @@
+-- 04_CreateProcedures.sql : Saklı yordam (Stored Procedure) tanımları

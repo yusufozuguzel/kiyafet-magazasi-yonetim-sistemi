@@ -1,0 +1,1 @@
+-- 06_TestQueries.sql : Test ve doğrulama sorguları

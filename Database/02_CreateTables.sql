@@ -1,0 +1,1 @@
+-- 02_CreateTables.sql : Tablo ve kısıtlama tanımları

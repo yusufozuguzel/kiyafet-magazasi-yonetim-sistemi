@@ -1,0 +1,1 @@
+-- 01_CreateDatabase.sql : Veritabanı oluşturma betiği

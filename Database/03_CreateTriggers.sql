@@ -1,0 +1,1 @@
+-- 03_CreateTriggers.sql : Tetikleyici (Trigger) tanımları
